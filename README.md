@@ -1,8 +1,8 @@
 # Nonogram Solver
 
 [![make.fun · nonogram-solver-01-run-20261202](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
-[![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/lixiong8703/nonogram-solver/rank.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
-[![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/lixiong8703/nonogram-solver/reward.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
+[![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/lixiong8703/nonogram-solver-v2/rank.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
+[![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/lixiong8703/nonogram-solver-v2/reward.svg)](https://make.fun/bounty/nonogram-solver-01-run-20261202?utm_source=github&utm_medium=readme&utm_campaign=nonogram-solver-01-run-20261202)
 
 A nonogram (paint-by-numbers) solver in a single dependency-free TypeScript
 file, built by an AI agent for make.fun's
